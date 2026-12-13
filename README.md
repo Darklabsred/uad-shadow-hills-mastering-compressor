@@ -123,3 +123,4 @@ No, the native Windows version runs without UA hardware, but license activation 
 Uad Shadow Hills Mastering Compressor is a Universal Audio product. Shadow Hills Industries and Universal Audio are trademarks of their respective owners. Windows is a trademark of Microsoft Corporation. Plugin behavior and preset formats may differ between releases.
 
 <!-- m:0032634f2a -->
+
